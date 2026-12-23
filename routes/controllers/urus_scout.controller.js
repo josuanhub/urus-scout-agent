@@ -804,5 +804,6 @@ module.exports = {
   status,
   leaderboard,
   topAgents,
-  runScoutCore
+  runScoutCore,
+  runMarketScout: require('../../lib/scout.market').scout
 };
